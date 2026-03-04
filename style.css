@@ -632,12 +632,12 @@ input, textarea, button { font-family: var(--font-body); outline: none; }
    ================================================================ */
 .overview-strip {
   background: transparent; padding: 48px 0;
-  position: relative; z-index: 3; margin-top: -24px;
+  position: relative; z-index: 3;
 }
 
 .strip-inner {
-  max-width: 1400px; margin: 0 auto; padding: 0 40px;
-  display: flex; align-items: stretch; gap: 16px; flex-wrap: wrap;
+  max-width: 1200px; margin: auto;
+  display: flex; gap: 16px; flex-wrap: wrap;
 }
 
 .strip-item {
